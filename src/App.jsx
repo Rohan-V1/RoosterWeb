@@ -193,9 +193,9 @@ function App() {
             <p>Take a look at ROOSTER in action.</p>
           </div>
           <div className="video-shell">
-            <iframe src="https://youtu.be/b-ZGz3AZOZM?si=c6DlP4QmKPwzkVwo?rel=0" title="ROOSTER app demo video" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
+            <iframe src="https://www.youtube-nocookie.com/embed/ZGz3AZOZM?rel=0" title="ROOSTER app demo video" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen />
           </div>
-          <p className="video-fallback">Video not loading? <a href="https://www.youtube.com/watch?v=WtV9a1gaW9c" target="_blank" rel="noreferrer">Open it on YouTube ↗</a></p>
+          <p className="video-fallback">Video not loading? <a href="https://www.youtube.com/watch?v=ZGz3AZOZM" target="_blank" rel="noreferrer">Open it on YouTube ↗</a></p>
         </section>
 
         <section className="screens-section section-pad" id="screens" aria-labelledby="screens-title">
